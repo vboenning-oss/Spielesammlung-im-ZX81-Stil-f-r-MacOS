@@ -29,6 +29,8 @@ Ein kleines Gangster-Abenteuer im Retro-Look.
 
 Mit dem Auto durch verschiedene Städte fahren, Hindernissen ausweichen, Aufgaben erledigen und den Komplizen sicher zum Ziel bringen.
 
+Es gibt 2 Versionen, einmal GTA ohne Polizei und GTAP mit Polizei für etwas mehr Würze und einen knackigeren Schwierigkeitsgrad.
+
 ### 🏎️ ZX81 Racer
 
 Ein klassisches Rennspiel im Stil der frühen Heimcomputer. Einfaches Spielprinzip, schnelle Reaktionen und jede Menge Retro-Feeling.
