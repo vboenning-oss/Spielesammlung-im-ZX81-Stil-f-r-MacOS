@@ -87,6 +87,8 @@ Heute schreiben wir dafür Python-Code – aber die Begeisterung ist im Grunde d
 
 **Back to the 80s. Less pixels, more fun!**
 
+Mit Command+ kann das Spielfenster beliebig vergrößert werden.
+
 ---
 
 *Ein privates Retro-Projekt – entwickelt mit Neugier, KI-Unterstützung und einer großen Portion Nostalgie.*
