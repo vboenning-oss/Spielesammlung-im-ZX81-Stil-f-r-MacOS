@@ -15,6 +15,7 @@ Was früher mit 1 KB RAM, monochromer Grafik und selbst abgetippten BASIC-Progra
 
 Die Idee dahinter ist einfach: den Charme der frühen Heimcomputerzeit wieder aufleben lassen – mit minimalistischer Grafik, einfachen Spielprinzipien, kleinen Herausforderungen und einer guten Portion Nostalgie.
 
+
 ## 🎮 Die Spiele
 
 ### 🪰 ZX81 Fliegenfänger
@@ -99,6 +100,8 @@ Heute in Python, alle Games im selben Stil. Die Sammlung wird bei Gelegenheit er
 
 
 Mit Command+ kann das Spielfenster beliebig vergrößert werden. Alle Spiele sind Casual Games. Max Spielzeit vielleicht 5 Minuten zum durchzocken oder man ist vorher tot⚰️😁.
+
+Update: Im Programm ZX81Spielesammlung sind alle Games zusammengefasst und können ausgewählt und gespielt werden. Als Bonus gibt es in der ZX81Spielesammlung noch das Spiel Cliffdiving.
 
 ---
 
