@@ -3,6 +3,7 @@
 <img width="459" height="633" alt="SCR-20261211-mgnz" src="https://github.com/user-attachments/assets/90567516-6cdd-458e-81e8-b3ba49f2073c" />
 <img width="463" height="650" alt="SCR-20261211-mfnm" src="https://github.com/user-attachments/assets/af0bcd22-7f09-4c5f-bc93-3158507c50e2" />
 <img width="419" height="588" alt="SCR-20261211-mfsn" src="https://github.com/user-attachments/assets/aa3b7ce0-ef9f-4682-921f-5c295f66ecc4" />
+<img width="513" height="693" alt="SCR-20261211-ndug" src="https://github.com/user-attachments/assets/763adf05-f46f-4914-a5f3-61b629b13d08" />
 
 
 # Spielesammlung-im-ZX81-Stil-für-MacOS# 🕹️ ZX81 Retro Games – Eine kleine Zeitreise
