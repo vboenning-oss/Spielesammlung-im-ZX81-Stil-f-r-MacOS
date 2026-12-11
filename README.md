@@ -19,7 +19,7 @@ Die Idee dahinter ist einfach: den Charme der frühen Heimcomputerzeit wieder au
 
 Eine Neuinterpretation des gleichnamigen BASIC-Spiels aus der Zeitschrift *Homecomputer*, Ausgabe Oktober 1984.
 
-Eine besondere persönliche Geschichte steckt ebenfalls dahinter: Meine Mutter hatte mir damals den Original-Programmcode kopiert, damit ich das Spiel immer wieder abtippen und spielen konnte.
+Eine besondere persönliche Geschichte steckt ebenfalls dahinter: Meine inzwischen verstorbene Mutter hatte mir damals den Original-Programmcode fotokopiert, damit ich das Spiel immer wieder abtippen und spielen konnte. Die Speicherung auf Kasette war damals ja noch "verbesserungswürdig".
 
 Weiter unten hänge ich einen Screenshot an des Original Listings aus der Homecomputer Ausgabe 10/84 Seite 23.
 
@@ -94,7 +94,7 @@ Heute in Python, alle Games im selben Stil. Die Sammlung wird bei Gelegenheit er
 
 
 
-Mit Command+ kann das Spielfenster beliebig vergrößert werden.
+Mit Command+ kann das Spielfenster beliebig vergrößert werden. Alle Spiele sind Casual Games. Max Spielzeit vielleicht 5 Minuten zum durchzocken oder man ist vorher tot⚰️😁.
 
 ---
 
