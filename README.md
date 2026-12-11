@@ -22,7 +22,7 @@ Die Idee dahinter ist einfach: den Charme der frühen Heimcomputerzeit wieder au
 
 Eine Neuinterpretation des gleichnamigen BASIC-Spiels aus der Zeitschrift *Homecomputer*, Ausgabe Oktober 1984.
 
-Eine besondere persönliche Geschichte steckt ebenfalls dahinter: Meine inzwischen verstorbene Mutter hatte mir damals den Original-Programmcode fotokopiert, damit ich das Spiel immer wieder abtippen und spielen konnte. Die Speicherung auf Kasette war damals ja noch "verbesserungswürdig".
+Eine besondere persönliche Geschichte steckt ebenfalls dahinter: Meine inzwischen verstorbene Mutter hatte mir damals den Original-Programmcode fotokopiert, damit ich das Spiel immer wieder abtippen und spielen konnte. Die Speicherung auf Kasette war damals ja noch "verbesserungswürdig". Mit dem Fliegenfänger fing alles an und ich habe noch andere Ideen umgesetzt, wobei Gemini die Fleißarbeit erledigte, während ich selber am Feinschliff und an der Balance der Games gearbeitet hab. Ich habe nur rudimentäre Programmiererfahrung. Die Entwicklung aller Spiele und des Launchers beanspruchte 2 Tage!!!
 
 Weiter unten hänge ich einen Screenshot an des Original Listings aus der Homecomputer Ausgabe 10/84 Seite 23.
 
@@ -95,7 +95,7 @@ Diese Sammlung ist ein kleines Hobbyprojekt und eine Hommage an die Anfangszeit 
 
 Damals waren 1 KB RAM, ein Schwarz-Weiß-Fernseher und ein paar Zeilen BASIC genug, um stundenlang Spaß zu haben, wenn der Rechner nicht gerade wieder abstürzte
 
-Heute in Python, alle Games im selben Stil. Die Sammlung wird bei Gelegenheit erweitert
+Heute in Python, alle Games im selben Stil. Die Sammlung wird bei Gelegenheit erweitert.
 
 
 
