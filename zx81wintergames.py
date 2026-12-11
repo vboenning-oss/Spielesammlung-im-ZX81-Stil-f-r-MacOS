@@ -110,7 +110,6 @@ def disziplin_slalom(stdscr):
         stdscr.erase()
         stdscr.addstr(0, 0, f"SLALOM  TORE:{tore_geschafft}/{tore_anzahl}  FEHL:{fehler}")
 
-        # Kleines Bergpanorama ganz oben und Tannen am Pistenrand
         stdscr.addstr(1, 0, "   ▲      ▲          ▲      ▲   ")
         stdscr.addstr(2, 0, "  /▒\\    /▓\\        /▒\\    /▓\\  ")
         for ty_rand in range(3, 21, 3):
@@ -229,7 +228,6 @@ def disziplin_skispringen(stdscr):
 
         for idx, flug_x in enumerate(range(12, 30)):
             stdscr.erase()
-            # Ruhigerer Seitenwind (nur alle 3 Schritte ein leichter Impuls)
             if idx % 3 == 1:
                 balance += random.choice([-1, 1])
 
@@ -258,7 +256,6 @@ def disziplin_skispringen(stdscr):
             stdscr.addstr(springer_y, flug_x, symbol)
             stdscr.refresh()
 
-            # Größeres Toleranzfenster (-4 bis +4 erlaubt)
             if abs(balance) > 4:
                 gestuerzt = True
                 break
@@ -295,92 +292,102 @@ def disziplin_skispringen(stdscr):
     warte_auf_space(stdscr)
     return punkte
 
- 
-
 def disziplin_biathlon(stdscr):
     stdscr.erase()
     zeichne_berge(stdscr, 1)
     stdscr.addstr(6, 4, "DISZIPLIN 3: BIATHLON")
-    stdscr.addstr(8, 2, "1. LOIPE: MIT [Y/Z] UND [X]")
-    stdscr.addstr(9, 5, "ZUM SCHIESSSTAND LAUFEN.")
-    stdscr.addstr(11, 2, "2. SCHIESSEN: ALLE 5 ZIELE (O)")
+    stdscr.addstr(8, 2, "3X LOIPE (60M) & 2X SCHIESSEN:")
+    stdscr.addstr(10, 2, "1. LAUFEN: [Y/Z] & [X] WECHSEL")
+    stdscr.addstr(11, 2, "2. SCHIESSEN: LIEGEND & STEHEND")
     stdscr.addstr(12, 5, "MIT [LEERTASTE] TREFFEN!")
     stdscr.addstr(16, 2, "[LEERTASTE] FUER START...")
     stdscr.refresh()
     warte_auf_space(stdscr)
 
-    distanz = 0.0
-    letzte_taste = None
+    gesamt_treffer = 0
+    scheiben_pos = (6, 10, 14, 18, 22)
     start_zeit = time.time()
 
-    while distanz < 100.0:
-        zeit = time.time() - start_zeit
-        stdscr.erase()
-        stdscr.addstr(0, 0, f"BIATHLON LOIPE  ZEIT: {zeit:.1f}S")
-        zeichne_berge(stdscr, 2)
-        stdscr.addstr(7, 2, "T      T          T      T")
-        pos = min(28, int((distanz / 100.0) * 28))
-        stdscr.addstr(12, 1, "~" * 30)
-        stdscr.addstr(11, 1 + pos, "K")
-        stdscr.addstr(15, 2, f"STRECKE: {int(distanz)} / 100 M")
-        stdscr.refresh()
+    for runde in range(1, 4):
+        distanz = 0.0
+        letzte_taste = None
+        curses.flushinp()
 
-        taste = stdscr.getch()
-        if taste in (ord('y'), ord('Y'), ord('z'), ord('Z')) and letzte_taste != 'L':
-            distanz += 2.2
-            letzte_taste = 'L'
-            spiele_ton(220, 0.02)
-        elif taste in (ord('x'), ord('X')) and letzte_taste != 'R':
-            distanz += 2.2
-            letzte_taste = 'R'
-            spiele_ton(260, 0.02)
-        time.sleep(0.02)
+        while distanz < 60.0:
+            zeit = time.time() - start_zeit
+            stdscr.erase()
+            stdscr.addstr(0, 0, f"LOIPE {runde}/3     ZEIT: {zeit:.1f}S")
+            zeichne_berge(stdscr, 2)
+            stdscr.addstr(7, 2, "T      T          T      T")
+            pos = min(28, int((distanz / 60.0) * 28))
+            stdscr.addstr(12, 1, "~" * 30)
+            stdscr.addstr(11, 1 + pos, "K")
+            stdscr.addstr(15, 2, f"RUNDE {runde}: {int(distanz)} / 60 M")
+            stdscr.refresh()
 
-    scheiben = [True, True, True, True, True]
-    visier_x = 4
-    visier_dir = 1
-    schuesse = 5
-    treffer = 0
-    scheiben_pos = (6, 10, 14, 18, 22)
+            taste = stdscr.getch()
+            if taste in (ord('y'), ord('Y'), ord('z'), ord('Z')) and letzte_taste != 'L':
+                distanz += 2.0
+                letzte_taste = 'L'
+                spiele_ton(220, 0.02)
+            elif taste in (ord('x'), ord('X')) and letzte_taste != 'R':
+                distanz += 2.0
+                letzte_taste = 'R'
+                spiele_ton(260, 0.02)
+            time.sleep(0.02)
 
-    curses.flushinp()
-    while schuesse > 0 and any(scheiben):
-        stdscr.erase()
-        stdscr.addstr(0, 0, f"SCHIESSSTAND  SCHUSS:{schuesse}  TREFF:{treffer}")
-        zeichne_berge(stdscr, 2)
-        stdscr.addstr(8, 3, "==========================")
-        for idx, sx in enumerate(scheiben_pos):
-            stdscr.addstr(9, sx, "O" if scheiben[idx] else "X")
-        stdscr.addstr(11, visier_x, "^")
-        stdscr.refresh()
+        if runde < 3:
+            scheiben = [True, True, True, True, True]
+            visier_x = 4
+            visier_dir = 1
+            schuesse = 5
+            runden_treffer = 0
+            anschlag = "LIEGEND" if runde == 1 else "STEHEND"
+            visier_tempo = 0.055 if runde == 1 else 0.038
 
-        if stdscr.getch() == 32:
-            schuesse -= 1
-            getroffen = False
-            for idx, sx in enumerate(scheiben_pos):
-                if scheiben[idx] and visier_x == sx:
-                    scheiben[idx] = False
-                    treffer += 1
-                    getroffen = True
-                    spiele_ton(990, 0.09)
-                    break
-            if not getroffen:
-                spiele_ton(150, 0.12)
-            time.sleep(0.15)
             curses.flushinp()
+            while schuesse > 0 and any(scheiben):
+                stdscr.erase()
+                stdscr.addstr(0, 0, f"{anschlag} ({runde}/2)   SCHUSS:{schuesse}")
+                zeichne_berge(stdscr, 2)
+                stdscr.addstr(8, 3, "==========================")
+                for idx, sx in enumerate(scheiben_pos):
+                    stdscr.addstr(9, sx, "O" if scheiben[idx] else "X")
+                stdscr.addstr(11, visier_x, "^")
+                stdscr.addstr(15, 2, f"TREFFER AKTUELL: {runden_treffer}/5")
+                stdscr.refresh()
 
-        visier_x += visier_dir
-        if visier_x >= 25 or visier_x <= 4:
-            visier_dir = -visier_dir
-        time.sleep(0.055)
+                if stdscr.getch() == 32:
+                    schuesse -= 1
+                    getroffen = False
+                    for idx, sx in enumerate(scheiben_pos):
+                        if scheiben[idx] and visier_x == sx:
+                            scheiben[idx] = False
+                            runden_treffer += 1
+                            gesamt_treffer += 1
+                            getroffen = True
+                            spiele_ton(990, 0.09)
+                            break
+                    if not getroffen:
+                        spiele_ton(150, 0.12)
+                    time.sleep(0.15)
+                    curses.flushinp()
 
-    strafzeit = (5 - treffer) * 3.0
+                visier_x += visier_dir
+                if visier_x >= 25 or visier_x <= 4:
+                    visier_dir = -visier_dir
+                time.sleep(visier_tempo)
+
+            time.sleep(0.4)
+
+    fehler = 10 - gesamt_treffer
+    strafzeit = fehler * 3.0
     gesamt_zeit = (time.time() - start_zeit) + strafzeit
-    punkte = max(100, int(1000 - (gesamt_zeit - 10.0) * 45))
+    punkte = max(100, int(1000 - (gesamt_zeit - 18.0) * 28))
 
     stdscr.erase()
     zeichne_berge(stdscr, 1)
-    stdscr.addstr(6, 4, f"TREFFER: {treffer} VON 5")
+    stdscr.addstr(6, 4, f"TREFFER: {gesamt_treffer} VON 10")
     stdscr.addstr(8, 4, f"STRAFZEIT: +{strafzeit:.0f} SEK")
     stdscr.addstr(10, 4, f"GESAMTZEIT: {gesamt_zeit:.1f} SEK")
     stdscr.addstr(12, 4, f"PUNKTE: +{punkte}")
