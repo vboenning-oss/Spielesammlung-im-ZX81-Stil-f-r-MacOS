@@ -1,3 +1,10 @@
+<img width="459" height="634" alt="SCR-20261211-mfwv" src="https://github.com/user-attachments/assets/39d91ca6-e99a-4f2d-9417-2fcc757a52ac" />
+<img width="465" height="659" alt="SCR-20261211-mgib" src="https://github.com/user-attachments/assets/259fe577-567c-448c-b39b-6b0048bdafe7" />
+<img width="459" height="633" alt="SCR-20261211-mgnz" src="https://github.com/user-attachments/assets/90567516-6cdd-458e-81e8-b3ba49f2073c" />
+<img width="463" height="650" alt="SCR-20261211-mfnm" src="https://github.com/user-attachments/assets/af0bcd22-7f09-4c5f-bc93-3158507c50e2" />
+<img width="419" height="588" alt="SCR-20261211-mfsn" src="https://github.com/user-attachments/assets/aa3b7ce0-ef9f-4682-921f-5c295f66ecc4" />
+<img width="419" height="588" alt="SCR-20261211-mfsn" src="https://github.com/user-attachments/assets/7e5a24e4-89bd-4f73-862e-e3c005a6cdb3" />
+<img width="463" height="650" alt="SCR-20261211-mfnm" src="https://github.com/user-attachments/assets/8e03761e-84cf-4a17-ac7a-88983b20155a" />
 # Spielesammlung-im-ZX81-Stil-f-r-MacOS# 🕹️ ZX81 Retro Games – Eine kleine Zeitreise
 
 Willkommen bei meiner kleinen Sammlung von Retro-Computerspielen im Stil des legendären **Sinclair ZX81**.
