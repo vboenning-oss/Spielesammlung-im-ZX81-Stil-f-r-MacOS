@@ -96,4 +96,4 @@ Mit Command+ kann das Spielfenster beliebig vergrößert werden.
 <img width="1580" height="1434" alt="SCR-20261211-ijwi" src="https://github.com/user-attachments/assets/d7392cb0-8b9f-4fd6-8ac3-ffdc7e8ebeb1" />
 <img width="478" height="599" alt="SCR-20261211-iyrp" src="https://github.com/user-attachments/assets/474e2255-ea49-4278-90a4-78aef84fe6c4" />
 <img width="450" height="534" alt="SCR-20261211-iynq" src="https://github.com/user-attachments/assets/8f1abbff-a2a8-401b-84f8-f4af27b27754" />
-
+<img width="2816" height="1762" alt="SCR-20261211-mfef" src="https://github.com/user-attachments/assets/186f1696-9ad6-4ee4-80ee-f5be33718f0b" />
