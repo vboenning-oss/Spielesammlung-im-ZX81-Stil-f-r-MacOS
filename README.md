@@ -5,7 +5,7 @@
 <img width="419" height="588" alt="SCR-20261211-mfsn" src="https://github.com/user-attachments/assets/aa3b7ce0-ef9f-4682-921f-5c295f66ecc4" />
 
 
-# Spielesammlung-im-ZX81-Stil-f-r-MacOS# 🕹️ ZX81 Retro Games – Eine kleine Zeitreise
+# Spielesammlung-im-ZX81-Stil-für-MacOS# 🕹️ ZX81 Retro Games – Eine kleine Zeitreise
 
 Willkommen bei meiner kleinen Sammlung von Retro-Computerspielen im Stil des legendären **Sinclair ZX81**.
 
