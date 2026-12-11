@@ -70,7 +70,7 @@ Mit Punktewertung, Gesamtwertung, Rekorden und Soundeffekten.
 
 ## 🚀 Installation und Start
 
-Alle Spiele werden als eigenständige ausführbare Dateien bereitgestellt.
+Alle Spiele werden als eigenständige ausführbare Dateien oder als Gesamtpaket mit Bonus-Game bereitgestellt.
 
 **Python muss nicht installiert sein.** Einfach die passende Datei herunterladen und starten. Wenn der Programmcode gesichtet und erweitert oder geändert werden soll, braucht es natürlich python3 und vs Code.
 
