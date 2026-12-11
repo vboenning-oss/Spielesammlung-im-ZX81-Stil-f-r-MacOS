@@ -81,11 +81,11 @@ Dieser Hinweis gilt für selbst erstellte Programme. Starte ausführbare Dateien
 
 Diese Sammlung ist ein kleines Hobbyprojekt und eine Hommage an die Anfangszeit der Heimcomputer.
 
-Damals waren 1 KB RAM, ein Schwarz-Weiß-Fernseher und ein paar Zeilen BASIC genug, um stundenlang Spaß zu haben.
+Damals waren 1 KB RAM, ein Schwarz-Weiß-Fernseher und ein paar Zeilen BASIC genug, um stundenlang Spaß zu haben, wenn der Rechner nicht gerade wieder abstürzte
 
-Heute schreiben wir dafür Python-Code – aber die Begeisterung ist im Grunde dieselbe geblieben.
+Heute in Python, alle Games im selben Stil. Die Sammlung wird bei Gelegenheit erweitert
 
-**Back to the 80s. Less pixels, more fun!**
+
 
 Mit Command+ kann das Spielfenster beliebig vergrößert werden.
 
