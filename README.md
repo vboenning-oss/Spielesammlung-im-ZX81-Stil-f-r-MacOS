@@ -30,7 +30,7 @@ Weiter unten hänge ich einen Screenshot an des Original Listings aus der Homeco
 
 Ein kleines Gangster-Abenteuer im Retro-Look.
 
-Mit dem Auto durch verschiedene Städte fahren, Hindernissen ausweichen, Aufgaben erledigen und den Komplizen sicher zum Ziel bringen.
+Mit dem Auto durch verschiedene Städte fahren, Hindernissen ausweichen, nicht ins Wasser fahren und den Komplizen sicher zum Gangsterhauptquartier bringen.
 
 Es gibt 2 Versionen, einmal GTA ohne Polizei und GTAP mit Polizei für etwas mehr Würze und einen knackigeren Schwierigkeitsgrad.
 
