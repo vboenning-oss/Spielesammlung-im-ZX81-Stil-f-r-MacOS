@@ -91,7 +91,7 @@ Dieser Hinweis gilt für selbst erstellte Programme. Starte ausführbare Dateien
 
 ## ❤️ Warum das Ganze?
 
-Diese Sammlung ist ein kleines Hobbyprojekt und eine Hommage an die Anfangszeit der Heimcomputer.
+Diese Sammlung ist ein kleines Hobbyprojekt und eine Hommage an die Anfangszeit der Heimcomputer. Es ging mir hier nicht um den hundertsten Breakout oder Pacman Klon. Es ging mir auch darum, wie würde zB ein GTA oder Wintergames auf der doch recht limitierten ZX81 Hardware aussehen und auch spielbar sein.
 
 Damals waren 1 KB RAM, ein Schwarz-Weiß-Fernseher und ein paar Zeilen BASIC genug, um stundenlang Spaß zu haben, wenn der Rechner nicht gerade wieder abstürzte
 
